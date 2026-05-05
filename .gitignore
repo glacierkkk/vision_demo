@@ -1,0 +1,64 @@
+# Build directories
+build/
+build-*/
+bin/
+lib/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.cmake
+*.cmake.in
+install_manifest.txt
+
+# Qt generated files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qrc
+
+# Visual Studio files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+.vs/
+
+# Qt Creator files
+*.pro.user
+*.pro.user.*
+.qmake.stash
+
+# Executables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.o
+*.obj
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# PCL related temporary files
+*.pcd
+*.ply
+
+# macOS
+.DS_Store
